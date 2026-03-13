@@ -1,0 +1,23 @@
+/* reset */
+*,
+*::before,
+*::after {
+    /* do not add padding and margin to height and width of elements */
+    box-sizing: border-box;
+}
+
+* {
+    margin: 0;
+}
+
+a {
+    text-decoration: none;
+    display: inline-block;
+}
+
+img,
+picture,
+svg {
+    max-width: 100%;
+    display: block;
+}
