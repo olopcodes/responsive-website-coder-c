@@ -42,3 +42,13 @@ svg {
     max-width: 100%;
     display: block;
 }
+
+.wrapper {
+    /* the width on mobile, 24px of space on each side */
+    /* min function takes two parameters min(minSize, maxSize) better to use the 48px on mobile*/
+    /* dividing the 1200 by 16 because base font size is 16 pixels, multiplying by 1 rem to convert to rem */
+    width: min(calc(100% - 48px), calc(1200 / 16 * 1rem));
+    margin: auto;
+    /* below is the new way */
+    margin-inline: auto;
+}
