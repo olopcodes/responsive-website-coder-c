@@ -24,7 +24,33 @@
     <body>
         <!-- skip link for screen readers -->
         <a class="visually-hidden skip" href="#main">Skip to main content</a>
-        <header></header>
+        <header class="topnav">
+            <!-- for screen readers -->
+            <h2 class="visually-hidden">Header</h2>
+            <div class="wrapper">
+                <a class="topnav__homelink" href="/index.html">
+                    <img
+                        src="/images/logo-mythos.svg"
+                        alt="Mythos Homepage"
+                        class="topnav__logo"
+                    />
+                </a>
+
+                <nav>
+                    <ul class="topnav__links">
+                        <li class="topnav__item">
+                            <a class="topnav__link" href="#">Features</a>
+                        </li>
+                        <li class="topnav__item">
+                            <a class="topnav__link" href="#">Pricing</a>
+                        </li>
+                        <li class="topnav__item">
+                            <a class="topnav__link" href="#">About</a>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
         <main id="main">
             <div class="wrapper">
                 <h1>Lorem ipsum dolor sit amet.</h1>
@@ -46,6 +72,8 @@
                 </p>
             </div>
         </main>
-        <footer></footer>
+        <footer>
+            <h2 class="visually-hidden">Footer</h2>
+        </footer>
     </body>
 </html>
