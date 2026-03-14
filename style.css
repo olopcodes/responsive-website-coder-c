@@ -148,5 +148,15 @@
         width: 1px;
         height: 1px;
         overflow: hidden;
+
+        /* skip link appears on focus */
+        &.skip:focus {
+            left: 0;
+            width: auto;
+            height: auto;
+            background-color: white;
+            padding: 10px;
+            border: 1px solid;
+        }
     }
 }
