@@ -125,6 +125,7 @@
     svg {
         max-width: 100%;
         display: block;
+        height: auto;
     }
 
     .wrapper {
@@ -142,15 +143,39 @@
     .topnav {
         background-color: var(--color-header-bg);
 
+        .topnav__wrapper {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-block: calc(12 / 16 * 1rem);
+            @media (width >= calc(600 / 16 * 1rem)) {
+                padding-block: 1.125rem;
+            }
+        }
+
         .topnav__homelink {
+            &:hover {
+                opacity: 0.9;
+            }
         }
 
         .topnav__logo {
+            width: calc(70 / 16 * 1rem);
+            height: auto;
+            @media (width >= calc(600 / 16 * 1rem)) {
+                width: calc(128 / 16 * 1rem);
+            }
         }
 
         .topnav__links {
             list-style-type: none;
             padding: 0;
+            display: flex;
+            gap: calc(9 / 16 * 1rem);
+
+            @media (width >= calc(600 / 16 * 1rem)) {
+                gap: 1.5rem;
+            }
         }
 
         .topnav__item {
@@ -162,6 +187,12 @@
             letter-spacing: 0.05em;
             text-transform: uppercase;
             color: var(--color-text-light);
+
+            &:hover {
+                text-decoration: underline;
+                text-decoration-thickness: 2px;
+                text-underline-offset: 4px;
+            }
         }
     }
 }
